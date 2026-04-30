@@ -21,12 +21,12 @@ class Controller {
 
    
     if (window.location.pathname.includes('main.html')) {
-        if (user) {
-            this.view.renderLinks(this.model.getLinksForUser());
-        } else {
-            window.location.href = 'login.html';
+    if (user) {
+        this.view.renderLinks(this.model.getLinksForUser());
+    } else {
+        window.location.href = 'login.html';
     }
-
+}
     this.setupListeners();
 }
 
