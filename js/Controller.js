@@ -24,6 +24,7 @@ class Controller {
     if (user) {
         this.view.renderLinks(this.model.getLinksForUser());
     } else {
+        if (this.view.mainWorkArea) this.view.mainWorkArea.style.display = 'none';
         window.location.href = 'login.html';
     }
 }
